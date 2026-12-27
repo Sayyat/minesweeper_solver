@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Minesweeper Bot</string>
+    <string name="service_name">Minesweeper Bot Overlay</string>
+    <string name="service_description">Offline Rust Tank/CSP solver and floating overlay for Minesweeper (Draziw.Button.Mines).</string>
+</resources>
